@@ -1,0 +1,233 @@
+/* src/app/(auth)/two-factor/two-factor.module.css */
+.twoFactorContainer {
+  width: 100%;
+  max-width: 450px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.form {
+  width: 100%;
+}
+
+.errorAlert {
+  background-color: #fee;
+  color: #c33;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  border-left: 4px solid #c33;
+}
+
+.codeInputs {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.codeInput {
+  width: 50px;
+  height: 60px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.codeInput:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.codeInput:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.timer {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #666;
+}
+
+.time {
+  font-weight: 600;
+  color: #667eea;
+}
+
+.expired {
+  color: #ff4444;
+}
+
+.verifyButton {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin-bottom: 16px;
+}
+
+.verifyButton:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.verifyButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.resendButton {
+  background: none;
+  border: none;
+  color: #667eea;
+  font-size: 14px;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.resendButton:hover:not(:disabled) {
+  color: #764ba2;
+}
+
+.resendButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.backLink {
+  color: #666;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.backLink:hover {
+  color: #667eea;
+  text-decoration: underline;
+}
+
+.helpText {
+  text-align: center;
+  font-size: 14px;
+}
+
+.helpText a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.helpText a:hover {
+  text-decoration: underline;
+}
+
+.alternativeMethods {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid #eee;
+}
+
+.orText {
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.orText::before,
+.orText::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 30%;
+  height: 1px;
+  background-color: #eee;
+}
+
+.orText::before {
+  left: 0;
+}
+
+.orText::after {
+  right: 0;
+}
+
+.methods {
+  display: flex;
+  gap: 12px;
+}
+
+.methodButton {
+  flex: 1;
+  padding: 12px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.methodButton:hover {
+  background-color: #f8f8f8;
+  border-color: #999;
+}
+
+.methodIcon {
+  font-size: 18px;
+}
+
+@media (max-width: 480px) {
+  .codeInputs {
+    gap: 4px;
+  }
+
+  .codeInput {
+    width: 40px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .methods {
+    flex-direction: column;
+  }
+}
